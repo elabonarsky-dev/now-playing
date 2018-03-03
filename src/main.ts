@@ -12,7 +12,7 @@ const local = {
 };
 
 const main = async () => {
-  const TIME = 1000 * 60 * 30
+  // const TIME = 1000 * 60 * 30
   const bot = new Bot()
   bot.communityName = settings.communityName
   bot.week = settings.week
